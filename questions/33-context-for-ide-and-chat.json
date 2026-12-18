@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-33-context-for-ide-and-chat",
+    "type": "multi",
+    "question": "You use Copilot in VS Code for inline suggestions and Copilot Chat.\nYou want responses that take two helper modules into account.\nYou need to improve the context that Copilot uses.\n\nWhich two actions should you take?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Run `/clear` before every request so that Copilot reloads the project from scratch.",
+            "correct": false
+        },
+        {
+            "text": "Open the relevant helper files in editor tabs, and close files that are irrelevant to the task.",
+            "correct": true
+        },
+        {
+            "text": "In chat, highlight the code you care about and attach files or symbols with `#` variables.",
+            "correct": true
+        },
+        {
+            "text": "Add the helper files to a content exclusion rule so that Copilot treats them as lower priority.",
+            "correct": false
+        }
+    ],
+    "explanation": "For code completions, GitHub's guidance is to open any relevant files and close irrelevant ones, because Copilot uses your open files to understand the request. In chat, highlight the code you want Copilot to reference and attach context with keywords such as `#file` and `#selection`, or `@` to attach items such as files, issues or repositories on github.com.\n\n**Why not the other options:**\n- **`/clear`** — `/clear` starts a new chat session. It does not add project context.\n- **Content exclusion** — Excluded files are not used at all, so Copilot would ignore the helpers completely.\n\n**Source:** [Prompt engineering for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering)",
+    "category": "Apply prompt engineering and context crafting"
+}

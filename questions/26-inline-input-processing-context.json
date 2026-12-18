@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-26-inline-input-processing-context",
+    "question": "You have a developer who writes a function in one file that depends on a helper defined in a second file.\nInline suggestions in the first file ignore the helper.\nYou need to explain which context Copilot combines with the code around the cursor when it builds the prompt for an inline suggestion.\n\nWhat should you say?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "The complete contents of every file in the repository",
+            "correct": false
+        },
+        {
+            "text": "The developer's Copilot Chat history from earlier conversations",
+            "correct": false
+        },
+        {
+            "text": "Files that match an organization content exclusion rule",
+            "correct": false
+        },
+        {
+            "text": "Contextual information such as code snippets from files open in the editor's tabs",
+            "correct": true
+        }
+    ],
+    "explanation": "In the input-processing stage, the surrounding code from the cursor position is pre-processed, combined with contextual information such as code snippets from open tabs, and sent to the model as a prompt. Opening the file that contains the helper is therefore a practical way to improve suggestions. Chat prompts are different: they combine the prompt with the repository, open files and chat history.\n\n**Why not the other options:**\n- **Entire repository** — The prompt is scoped to the code around the cursor plus selected context. It is not a copy of the whole repository.\n- **Chat history** — Chat history is context for chat prompts. The inline suggestion pipeline uses surrounding code and open-tab context.\n- **Excluded files** — Excluded files do not inform suggestions in other files, so they cannot supply context.\n\n**Source:** [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)",
+    "category": "Understand GitHub Copilot data and architecture"
+}

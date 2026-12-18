@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-27-public-code-reference-facts",
+    "type": "multi",
+    "question": "A security reviewer asks how Copilot's check for suggestions that match public code works for inline suggestions.\nYou need to give the reviewer accurate information.\n\nWhich two statements should you make?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Matches occur in roughly one in three suggestions, so most suggestions arrive with a code reference.",
+            "correct": false
+        },
+        {
+            "text": "Copilot compares a potential suggestion plus about 150 characters of surrounding code with an index of public code.",
+            "correct": true
+        },
+        {
+            "text": "The public-code index does not include private repositories.",
+            "correct": true
+        },
+        {
+            "text": "Members who get Copilot from an organization can override the organization's Block setting in their personal settings.",
+            "correct": false
+        }
+    ],
+    "explanation": "Code referencing compares a potential suggestion and approximately 150 characters of surrounding code with the public-code index, which is refreshed periodically and excludes private repositories and code hosted outside GitHub. Matches are in less than one percent of inline suggestions. Depending on policy they are blocked, or shown with information about the matching repositories and licenses. Seats that come from an organization inherit the organization's choice.\n\n**Why not the other options:**\n- **One in three** — Matches occur in less than 1 percent of inline suggestions, so you should not expect many code references.\n- **Personal override** — The setting is inherited from the organization or enterprise, and members cannot change it themselves.\n\n**Source:** [GitHub Copilot in IDEs](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-in-ides)",
+    "category": "Understand GitHub Copilot data and architecture"
+}

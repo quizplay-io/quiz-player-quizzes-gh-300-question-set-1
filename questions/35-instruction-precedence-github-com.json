@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-35-instruction-precedence-github-com",
+    "question": "You work in an organization on Copilot Business.\nOrganization custom instructions say \"Do not generate code blocks in responses.\" Your personal instructions on github.com say \"Show code in fenced code blocks.\" The repository has a `.github/copilot-instructions.md` file with unrelated guidance.\nYou ask Copilot Chat on github.com for a code example.\n\nWhich instruction takes precedence for this conflict?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "The organization custom instructions",
+            "correct": false
+        },
+        {
+            "text": "The repository-wide instructions in `.github/copilot-instructions.md`",
+            "correct": false
+        },
+        {
+            "text": "Your personal instructions",
+            "correct": true
+        },
+        {
+            "text": "Neither, because conflicting instructions are discarded",
+            "correct": false
+        }
+    ],
+    "explanation": "For Copilot Chat on github.com, all relevant instructions are provided to Copilot, and precedence from highest to lowest is: personal instructions, repository instructions (path-specific, then repository-wide, then agent instructions), then organization instructions. Other clients, such as the CLI, VS Code and Visual Studio, generally combine applicable files without defining a precedence order. Instructions are also non-deterministic, so Copilot may not follow them identically each time.\n\n**Why not the other options:**\n- **Organization instructions** — Organization instructions have the lowest precedence in Copilot Chat on github.com.\n- **Repository instructions** — Repository instructions rank below personal instructions and above organization instructions, and this file does not address the conflict.\n- **Both discarded** — All relevant instructions are provided to Copilot, and a defined order of precedence applies.\n\n**Source:** [About customizing GitHub Copilot responses](https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions)",
+    "category": "Apply prompt engineering and context crafting"
+}

@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-22-mcp-config-vscode-shared",
+    "question": "You have a team that uses Copilot agent mode in VS Code.\nYou need every developer who opens the repository to get the same MCP server configuration, committed with the code.\n\nWhere should you define the server?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "In `~/.copilot/mcp-config.json` on each developer's machine",
+            "correct": false
+        },
+        {
+            "text": "In `.github/copilot-instructions.md`",
+            "correct": false
+        },
+        {
+            "text": "In a prompt file at `.github/prompts/mcp.prompt.md`",
+            "correct": false
+        },
+        {
+            "text": "In a `.vscode/mcp.json` file in the repository",
+            "correct": true
+        }
+    ],
+    "explanation": "In VS Code, MCP servers are configured in a `.vscode/mcp.json` file, where a **Start** action appears at the top of the server list to start the servers and discover their tools. Committing that file shares the configuration with the team. Copilot CLI uses different files: `~/.copilot/mcp-config.json` at user level, and `.mcp.json` or `.github/mcp.json` at project level.\n\n**Why not the other options:**\n- **User-level CLI file** — This is the user-level configuration for Copilot CLI. It is not stored in the repository, so it is not shared.\n- **Repository instructions** — This file holds natural-language guidance for Copilot. It does not define or start MCP servers.\n- **Prompt file** — A prompt file defines a reusable chat task. It is not an MCP server configuration.\n\n**Source:** [Extending Copilot Chat with the Model Context Protocol (MCP)](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/extend-copilot-chat-with-mcp)",
+    "category": "Use GitHub Copilot features"
+}

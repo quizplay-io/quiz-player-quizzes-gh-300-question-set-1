@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-39-translate-script-prompt",
+    "question": "You have a standalone Perl script that counts words and characters in a text file.\nYour team wants it replaced with a TypeScript version that behaves exactly as before and that developers can run with Node.\nYou need to ask Copilot Chat for the translation.\n\nWhich prompt is most effective?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Rewrite this script in TypeScript, and improve its structure and add new features while you are at it.",
+            "correct": false
+        },
+        {
+            "text": "Convert this Perl script to TypeScript, using whatever approach you think is best.",
+            "correct": false
+        },
+        {
+            "text": "Convert this Perl script to TypeScript with identical functionality and output, and explain how to run it with Node.",
+            "correct": true
+        },
+        {
+            "text": "Convert only the first half of this script to TypeScript, then stop.",
+            "correct": false
+        }
+    ],
+    "explanation": "GitHub's translation example asks Copilot to convert a Perl script to TypeScript, requires that the functionality and output stay exactly the same, and asks how to run the new file with Node. Being specific about the constraints reduces ambiguity, and translating a standalone file such as a script is straightforward. Larger rewrites are better done piece by piece, with tests and review.\n\n**Why not the other options:**\n- **Improve and add features** — A translation should keep behavior the same. Adding features and restructuring mixes changes, so the result is harder to verify.\n- **Minimal prompt** — It omits the requirement to keep behavior identical and does not ask how to run the new file.\n- **First half only** — It splits work that is simple enough to do in one pass for a standalone file, and it leaves an unusable partial result.\n\n**Source:** [Translating code to a different programming language](https://docs.github.com/en/copilot/tutorials/copilot-cookbook/refactor-code/translate-code)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}

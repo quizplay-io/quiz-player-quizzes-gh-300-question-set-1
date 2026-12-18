@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-17-multi-org-policy-resolution",
+    "question": "You administer a GitHub enterprise that lets organizations decide each Copilot policy.\nA contractor holds Copilot Business seats from two organizations in the enterprise.\n- Organization A: Copilot CLI is disabled, and suggestions matching public code are Allowed.\n- Organization B: Copilot CLI is enabled, and suggestions matching public code are Blocked.\nYou need to determine the effective settings for the contractor.\n\nWhich result applies?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Copilot CLI is enabled, and suggestions matching public code are blocked.",
+            "correct": true
+        },
+        {
+            "text": "Copilot CLI is disabled, and suggestions matching public code are blocked.",
+            "correct": false
+        },
+        {
+            "text": "Copilot CLI is enabled, and suggestions matching public code are allowed.",
+            "correct": false
+        },
+        {
+            "text": "Copilot CLI is disabled, and suggestions matching public code are allowed.",
+            "correct": false
+        }
+    ],
+    "explanation": "When a user gets Copilot from several organizations in one enterprise, most policies resolve to the least restrictive organization (if any organization enabled the feature, it is enabled). A few sensitive policies resolve to the most restrictive organization. In this snapshot, Copilot CLI is least restrictive, while Suggestions matching public code, the Metrics API, and code review for members without a license are most restrictive.\n\n**Why not the other options:**\n- **CLI disabled, public code blocked** — Copilot CLI resolves to the least restrictive organization, so Organization B's enabled setting wins.\n- **CLI enabled, public code allowed** — The public code (privacy) policy is one of the sensitive policies and resolves to the most restrictive organization, which is Blocked.\n- **CLI disabled, public code allowed** — Both settings are reversed. CLI follows the least restrictive organization, and public code follows the most restrictive.\n\n**Source:** [Policy conflicts for users with multiple Copilot licenses](https://docs.github.com/en/copilot/reference/enterprise-administrators/policy-conflicts)",
+    "category": "Use GitHub Copilot features"
+}

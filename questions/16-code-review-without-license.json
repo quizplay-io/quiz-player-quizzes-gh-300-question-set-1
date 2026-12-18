@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-16-code-review-without-license",
+    "type": "multi",
+    "question": "You are an organization owner on Copilot Business.\nSome members do not have a Copilot license.\nYou need to let those members request Copilot code review on pull requests on github.com.\n\nWhich two policies should you enable?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Suggestions matching public code, set to Allowed for the organization.",
+            "correct": false
+        },
+        {
+            "text": "Opt in to preview features, which turns on code review for every unlicensed member.",
+            "correct": false
+        },
+        {
+            "text": "AI credits paid usage, which allows the organization to incur charges for code review usage.",
+            "correct": true
+        },
+        {
+            "text": "Allow members without a Copilot license to use Copilot code review in github.com.",
+            "correct": true
+        }
+    ],
+    "explanation": "Enabling code review for members without a license takes two policies. Enable AI credits paid usage first, then the sub-policy that allows members without a license to use code review on github.com. The second policy is disabled by default and resolves to the most restrictive organization. It is not available in IDEs, and credits used by unlicensed users are billed to the organization or enterprise.\n\n**Why not the other options:**\n- **Suggestions matching public code** — This policy governs public code matching in suggestions and has no effect on who may request a review.\n- **Opt in to preview features** — This policy is relevant to cross-repository context in reviews, not to unlicensed access.\n\n**Source:** [About GitHub Copilot code review](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review)",
+    "category": "Use GitHub Copilot features"
+}

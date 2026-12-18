@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-03-code-review-supplement-human",
+    "question": "You have a repository where Copilot code review runs on pull requests.\nA reviewer notices that Copilot flagged a problem that does not exist in the code, and missed a real defect in a large, complex change.\nYou need to set team expectations for how Copilot code review is used.\n\nWhat should you do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Switch Copilot code review to a larger model, because model selection is the supported way to fix missed defects.",
+            "correct": false
+        },
+        {
+            "text": "Require an Approve review from Copilot in branch protection, so only clean reviews can merge.",
+            "correct": false
+        },
+        {
+            "text": "Treat Copilot code review as a supplement to careful human review, because its feedback can contain false positives and misses.",
+            "correct": true
+        },
+        {
+            "text": "Add the large pull request to a content exclusion rule so Copilot stops reviewing it.",
+            "correct": false
+        }
+    ],
+    "explanation": "The agents application card lists hallucinated feedback (comments about problems that do not exist) and missed problems, especially in large or complex changes, as limitations of Copilot code review. It is designed to supplement human review, which keeps the final judgment with the team.\n\n**Why not the other options:**\n- **Switch the model** — Copilot code review does not support model switching. It uses a tuned mix of models and prompts.\n- **Require a Copilot approval** — By default Copilot leaves a Comment review, not an Approve review, so it cannot satisfy a required approval.\n- **Content exclusion for the PR** — Content exclusion applies to files and paths, not to pull requests, and it would remove review coverage instead of improving it.\n\n**Source:** [Responsible use of GitHub Copilot agents](https://docs.github.com/en/copilot/responsible-use/agents)",
+    "category": "Use GitHub Copilot responsibly"
+}

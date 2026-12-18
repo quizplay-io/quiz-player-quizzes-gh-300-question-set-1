@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-29-few-shot-prompting",
+    "question": "You ask Copilot Chat to write a function that normalizes phone numbers.\nYour prompt includes three sample inputs, each paired with the exact output format that you expect.\nYou need to name the prompting technique that you are using.\n\nWhich technique is it?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Few-shot prompting",
+            "correct": true
+        },
+        {
+            "text": "Zero-shot prompting",
+            "correct": false
+        },
+        {
+            "text": "Prompt chaining",
+            "correct": false
+        },
+        {
+            "text": "Retrieval-augmented prompting",
+            "correct": false
+        }
+    ],
+    "explanation": "Few-shot prompting includes a small number of worked examples, pairs of input and expected output, in the prompt. Zero-shot prompting gives only the instruction. GitHub's prompt engineering guidance recommends giving examples (example inputs, outputs, implementations, or even unit tests) so Copilot understands what you want. The terms zero-shot and few-shot come from the study material rather than GitHub Docs.\n\n**Why not the other options:**\n- **Zero-shot prompting** — Zero-shot prompts give the task with no examples. This prompt supplies three.\n- **Prompt chaining** — Chaining splits work across several prompts whose outputs feed one another. Here everything is in a single prompt.\n- **Retrieval-augmented prompting** — That technique adds retrieved documents to the prompt. Here the context is hand-written examples.\n\n**Source:** [Introduction to prompt engineering with GitHub Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/training/modules/introduction-prompt-engineering-with-github-copilot/) · [Prompt engineering for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering)",
+    "category": "Apply prompt engineering and context crafting"
+}

@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-37-integration-tests-with-mocks",
+    "question": "You have a `BankAccount` class whose `deposit` method calls an external `NotificationSystem` service.\nYou need Copilot Chat to produce integration tests for `deposit` that do not need a real connection to the service.\n\nWhich prompt is most effective?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Write integration tests for `deposit`, using mocks to simulate `NotificationSystem` and verify it is called.",
+            "correct": true
+        },
+        {
+            "text": "Write tests for the BankAccount class.",
+            "correct": false
+        },
+        {
+            "text": "Write integration tests for every method that connect to the real NotificationSystem.",
+            "correct": false
+        },
+        {
+            "text": "Write unit tests for the whole class, then rename the file to indicate integration tests.",
+            "correct": false
+        }
+    ],
+    "explanation": "GitHub's testing tutorial breaks the request into smaller pieces and states the scope: integration tests for the `deposit` function, using mocks to simulate the `NotificationSystem` and verify that it is called correctly. Specific scope and scenarios help Copilot generate more accurate tests, and complex scenarios need more detailed prompts.\n\n**Why not the other options:**\n- **Vague prompt** — It names neither integration tests nor the service interaction, so Copilot would likely produce basic unit tests.\n- **Real service** — The requirement is to avoid a real connection, and a single request for every method is broad rather than focused.\n- **Rename unit tests** — Renaming does not change what the tests verify. They would not exercise the interaction with the service.\n\n**Source:** [Writing tests with GitHub Copilot](https://docs.github.com/en/copilot/tutorials/write-tests)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}

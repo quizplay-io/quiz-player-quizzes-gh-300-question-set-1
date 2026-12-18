@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-32-keep-chat-history-relevant",
+    "question": "You finished a database migration task in a long Copilot Chat conversation.\nYou now ask an unrelated question about CSS, and the answers keep referring to the migration.\nYou need Copilot to use only relevant history.\n\nWhat should you do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Attach the migration scripts to the prompt so Copilot knows they are unrelated.",
+            "correct": false
+        },
+        {
+            "text": "Start a new conversation for the new task, or remove the turns that are no longer relevant.",
+            "correct": true
+        },
+        {
+            "text": "Switch from Ask mode to Agent mode so the earlier turns are ignored.",
+            "correct": false
+        },
+        {
+            "text": "Add a repository instruction that says to ignore earlier questions.",
+            "correct": false
+        }
+    ],
+    "explanation": "Conversational surfaces use the conversation history as context. To give Copilot only relevant history, start a new conversation or session when you begin a new task, and where the surface supports it, remove or roll back turns that no longer apply (the CLI offers `/undo` and `/rewind`). A long, unfocused history also fills the context window.\n\n**Why not the other options:**\n- **Attach more files** — Attaching files adds context rather than removing it, and it keeps the unrelated history in play.\n- **Switch modes** — Changing the mode does not discard conversation history.\n- **Repository instruction** — Custom instructions give standing guidance. They do not control which earlier turns are included in this conversation.\n\n**Source:** [Prompt engineering for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering)",
+    "category": "Apply prompt engineering and context crafting"
+}

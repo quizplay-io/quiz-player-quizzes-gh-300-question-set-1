@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-46-exclusion-propagation-vscode",
+    "question": "An organization owner added a content exclusion rule ten minutes ago.\nA developer who already had VS Code open still receives inline suggestions in the excluded file.\nYou need the developer to load the new rule without waiting.\n\nWhat should the developer do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Close and reopen the Copilot Chat panel.",
+            "correct": false
+        },
+        {
+            "text": "Wait 24 hours, because changes are applied once a day.",
+            "correct": false
+        },
+        {
+            "text": "Switch the file's language mode so that Copilot re-reads the rule.",
+            "correct": false
+        },
+        {
+            "text": "Run Developer: Reload Window from the Command Palette.",
+            "correct": true
+        }
+    ],
+    "explanation": "After you add or change content exclusions, it can take up to 30 minutes to take effect in IDEs that have already loaded the settings. In VS Code, you can reload them with **Developer: Reload Window**. In JetBrains IDEs and Visual Studio you close and reopen the application, and Vim/Neovim fetches exclusions each time a file is opened.\n\n**Why not the other options:**\n- **Reopen chat panel** — The exclusion settings are loaded by the extension, and reopening the panel does not refresh them.\n- **Wait 24 hours** — Changes can take up to 30 minutes to take effect in IDEs where settings are already loaded.\n- **Change language mode** — This does not reload content exclusion settings.\n\n**Source:** [Excluding content from GitHub Copilot](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

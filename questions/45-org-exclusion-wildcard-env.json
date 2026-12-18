@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-45-org-exclusion-wildcard-env",
+    "question": "You are an organization owner on Copilot Business.\nYou need Copilot to ignore every `.env` file for the members who get a seat from your organization, whether the file is in a Git repository or elsewhere on their disk.\n\nHow should you configure this?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "In the organization's Content exclusion settings, add the key `\"*\":` followed by the path `- \"**/.env\"`.",
+            "correct": true
+        },
+        {
+            "text": "In each repository's Content exclusion settings, add `- \"**/.env\"`.",
+            "correct": false
+        },
+        {
+            "text": "In the organization's Content exclusion settings, add the key `\".env\":` followed by `- \"*\"`.",
+            "correct": false
+        },
+        {
+            "text": "In `.github/copilot-instructions.md`, instruct Copilot never to read `.env` files.",
+            "correct": false
+        }
+    ],
+    "explanation": "In organization (and enterprise) settings, the key `\"*\":` followed by paths applies the patterns to all repositories and to files that are not under Git control. For example, `\"*\": [\"**/.env\"]` excludes `.env` files from every file-system root. Patterns use fnmatch notation and are case insensitive. Repository-level settings only list paths inside that repository.\n\n**Why not the other options:**\n- **Per-repository rules** — Repository settings cover only that repository, and they cannot reach files outside Git repositories.\n- **Key and value swapped** — The key must be `\"*\":` (every location) or a repository reference. A file pattern is not a valid key.\n- **Instructions file** — Instructions guide responses but do not enforce exclusion. Instructions are also not guaranteed to be followed every time.\n\n**Source:** [Excluding content from GitHub Copilot](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

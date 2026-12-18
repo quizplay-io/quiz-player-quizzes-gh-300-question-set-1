@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-13-prompt-file-on-demand",
+    "question": "You have a repository where several developers regularly generate API documentation.\nYou need a reusable, repository-stored task definition that developers run on demand from chat, and that does not add context to unrelated conversations.\n\nWhat should you create?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "A prompt file, such as `.github/prompts/document-api.prompt.md`",
+            "correct": true
+        },
+        {
+            "text": "A repository-wide instructions file at `.github/copilot-instructions.md`",
+            "correct": false
+        },
+        {
+            "text": "A path-specific file at `.github/instructions/api.instructions.md` with an `applyTo` glob",
+            "correct": false
+        },
+        {
+            "text": "An agent instructions file named `AGENTS.md` in the repository root",
+            "correct": false
+        }
+    ],
+    "explanation": "Prompt files are reusable Markdown templates with the `.prompt.md` extension, typically stored in `.github/prompts/`. Unlike custom instructions, which automatically provide context in their defined scope, a prompt file is invoked for a specific interaction, and in supported IDEs you run one by referencing or selecting it in chat.\n\n**Why not the other options:**\n- **Repository-wide instructions** — Custom instructions are applied automatically within their scope, so they would add the documentation task to every chat.\n- **Path-specific instructions** — This applies automatically whenever matching files are in scope, rather than running when a developer asks for it.\n- **`AGENTS.md`** — `AGENTS.md` provides always-on guidance to supported agents. It is not a task a developer selects for one interaction.\n\n**Source:** [Prompt files for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-files)",
+    "category": "Use GitHub Copilot features"
+}

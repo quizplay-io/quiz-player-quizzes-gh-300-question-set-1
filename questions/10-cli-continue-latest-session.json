@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-10-cli-continue-latest-session",
+    "question": "You closed a Copilot CLI session yesterday while working in a repository on the `feature/export` branch.\nYou have now opened a terminal in the same repository and branch.\nYou need to resume the most recent session for this repository and branch without choosing from a list.\n\nWhich command should you run?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "`copilot --resume`",
+            "correct": false
+        },
+        {
+            "text": "`copilot -p \"continue\"`",
+            "correct": false
+        },
+        {
+            "text": "`copilot --session-id latest`",
+            "correct": false
+        },
+        {
+            "text": "`copilot --continue`",
+            "correct": true
+        }
+    ],
+    "explanation": "`copilot --continue` resumes the most recent session for the current repository and branch, falling back to the current repository, the working directory, and then the most recent session overall. `copilot --resume` opens a picker, or takes a session ID, ID prefix or name. Inside a session, `/resume` switches to another session.\n\n**Why not the other options:**\n- **`--resume` with no value** — A bare `--resume` opens the interactive session picker, so you would still choose from a list.\n- **`-p`** — `-p` runs a single prompt programmatically and exits. It starts a new run instead of reopening the earlier session.\n- **`--session-id`** — `--session-id` needs an exact session or task ID. A value such as `latest` is not a valid ID, so no session is resumed.\n\n**Source:** [Resuming sessions with Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle)",
+    "category": "Use GitHub Copilot features"
+}

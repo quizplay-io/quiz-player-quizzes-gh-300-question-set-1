@@ -1,0 +1,21 @@
+{
+    "id": "gh300-s1-21-test-content-exclusion-vscode",
+    "type": "ordering",
+    "question": "You are an organization owner who has just added a content exclusion rule for a file.\nA developer uses VS Code and wants to confirm the rule works immediately, for both inline suggestions and Copilot Chat.\nYou need to give the developer the testing steps.\n\nMove the appropriate actions to the answer area and arrange them in the correct order.",
+    "items": [
+        "Enter `explain this file` and confirm that the file is not listed as a reference",
+        "In the excluded file, make the same edit and confirm that no suggestion appears",
+        "In a file that is not excluded, make an edit and confirm that an inline suggestion appears",
+        "Run Developer: Reload Window so the new exclusion settings are loaded",
+        "Open Copilot Chat, close other editors, and attach the excluded file as context"
+    ],
+    "correctOrder": [
+        "Run Developer: Reload Window so the new exclusion settings are loaded",
+        "In a file that is not excluded, make an edit and confirm that an inline suggestion appears",
+        "In the excluded file, make the same edit and confirm that no suggestion appears",
+        "Open Copilot Chat, close other editors, and attach the excluded file as context",
+        "Enter `explain this file` and confirm that the file is not listed as a reference"
+    ],
+    "explanation": "Changes can take up to 30 minutes to reach an IDE that has already loaded the settings, so a VS Code user forces a reload with **Developer: Reload Window**. To test, first confirm that suggestions still work in a non-excluded file, then repeat the edit in the excluded file and confirm none appears. To test chat, make the excluded file the only open file, attach it, and prompt `explain this file`. If the exclusion works, the file is not listed as a reference in the response.\n\n**Source:** [Excluding content from GitHub Copilot](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot)",
+    "category": "Use GitHub Copilot features"
+}

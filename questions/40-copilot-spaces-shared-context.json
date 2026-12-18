@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-40-copilot-spaces-shared-context",
+    "question": "You have a team that keeps pasting the same design notes, issue links and repository files into Copilot Chat on github.com.\nYou need a shareable collection of that context that grounds Copilot's answers, which every teammate with a Copilot license can use.\n\nWhat should you create?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "A prompt file that lists the links and notes",
+            "correct": false
+        },
+        {
+            "text": "A Copilot Space that holds the repositories, issues, notes and files",
+            "correct": true
+        },
+        {
+            "text": "Organization custom instructions that contain the notes",
+            "correct": false
+        },
+        {
+            "text": "A repository semantic index for the design notes",
+            "correct": false
+        }
+    ],
+    "explanation": "Copilot Spaces organize the context Copilot uses to answer your questions. A space can include repositories, code, pull requests, issues, free-text notes, images and uploads, and can be shared with teammates or an organization. Anyone with a Copilot license, including Copilot Free, can create and use spaces. Questions asked in a space count as chat requests and consume AI credits, or count toward the monthly chat limit on Free.\n\n**Why not the other options:**\n- **Prompt file** — A prompt file is a reusable prompt template. It is not a shareable collection of repositories, issues and uploaded content that Copilot answers from.\n- **Organization instructions** — These add standing guidance to every conversation. They are not a task-specific collection and are limited to Business and Enterprise organizations.\n- **Semantic index** — Semantic indexing helps Copilot search a repository's code. It is not a place to assemble notes, issues and files from several sources.\n\n**Source:** [About GitHub Copilot Spaces](https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}

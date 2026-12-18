@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-19-rest-api-seat-cleanup",
+    "type": "multi",
+    "question": "You are an organization owner.\nYou are writing a script that finds members who have not used Copilot recently and then cancels their seats.\nYou need to choose the REST API operations for the script.\n\nWhich two operations should you call?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Add users to the Copilot subscription for an organization, so that inactive members receive seats.",
+            "correct": false
+        },
+        {
+            "text": "List all Copilot seat assignments for the organization, including each user's `last_activity_at` value.",
+            "correct": true
+        },
+        {
+            "text": "Update the content exclusion rules for the organization, which changes the files Copilot can use.",
+            "correct": false
+        },
+        {
+            "text": "Remove users from the Copilot subscription for an organization.",
+            "correct": true
+        }
+    ],
+    "explanation": "The REST API can report seat assignments, including when each user last used Copilot, and can remove users from the organization's Copilot subscription. The docs give this exact scenario: scripting the revocation of seats for members who have not been using Copilot. Removal takes effect from the start of the next billing cycle. If `last_activity_at` looks stale, wait 24 hours and make sure telemetry is enabled in the IDE.\n\n**Why not the other options:**\n- **Add users** — This grants seats, which is the opposite of the cleanup you need.\n- **Content exclusion endpoint** — This manages exclusion rules and has nothing to do with seat assignments or activity.\n\n**Source:** [Reviewing user activity data for Copilot in your organization](https://docs.github.com/en/copilot/how-tos/administer-copilot/manage-for-organization/review-activity/review-user-activity-data)",
+    "category": "Use GitHub Copilot features"
+}

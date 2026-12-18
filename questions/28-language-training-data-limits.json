@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-28-language-training-data-limits",
+    "question": "You have a team that gets high-quality inline suggestions in JavaScript but weak, incomplete suggestions in a rarely used language.\nNo content exclusion rules apply, and the suggestions-matching-public-code setting is unchanged.\nYou need to explain the most likely reason for the difference.\n\nWhat should you say?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Copilot disables inline suggestions for languages that are not listed in the organization's policy.",
+            "correct": false
+        },
+        {
+            "text": "Suggestion quality depends on how much diverse training data exists for each language.",
+            "correct": true
+        },
+        {
+            "text": "Copilot only returns suggestions that match public code in less common languages, and then blocks them.",
+            "correct": false
+        },
+        {
+            "text": "Copilot gives equal quality in all languages, so the weaker result must come from the editor theme or font.",
+            "correct": false
+        }
+    ],
+    "explanation": "The application card lists limited scope as a limitation: for each language, the quality of suggestions depends on the volume and diversity of training data. JavaScript is well represented in public repositories and is one of the best-supported languages, while less-represented languages are harder. Output is also probabilistic, which is why suggestions must be reviewed.\n\n**Why not the other options:**\n- **Per-language policy** — There is no such per-language policy. Language support varies because of training data, not because of a policy setting.\n- **Blocked public matches** — Matches to public code are rare, and the public code filter would affect every language the same way.\n- **Editor appearance** — Quality is not equal across languages. The application card names limited scope and training-data volume as a limitation.\n\n**Source:** [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)",
+    "category": "Understand GitHub Copilot data and architecture"
+}

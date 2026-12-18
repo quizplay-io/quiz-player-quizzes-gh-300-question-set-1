@@ -1,0 +1,21 @@
+{
+    "id": "gh300-s1-08-cloud-agent-human-oversight",
+    "type": "ordering",
+    "question": "You have a repository with branch protection that requires one approval. A developer with write access assigns an issue to Copilot cloud agent. Workflow-approval settings for the agent are at their defaults.\nYou need to describe the order of the main oversight steps that apply to the work the agent produces.\n\nMove the appropriate actions to the answer area and arrange them in the correct order.",
+    "items": [
+        "A person reviews the code and the session logs",
+        "A user with write access assigns the issue to Copilot",
+        "Copilot pushes to a new `copilot/` branch and opens a draft pull request",
+        "Someone other than the requester approves, and a person merges once required checks pass",
+        "A user with write access clicks Approve and run workflows so Actions checks run"
+    ],
+    "correctOrder": [
+        "A user with write access assigns the issue to Copilot",
+        "Copilot pushes to a new `copilot/` branch and opens a draft pull request",
+        "A person reviews the code and the session logs",
+        "A user with write access clicks Approve and run workflows so Actions checks run",
+        "Someone other than the requester approves, and a person merges once required checks pass"
+    ],
+    "explanation": "The order follows GitHub's documented safeguards. Only users with write access can trigger the agent. The agent pushes to a single branch, which is a new `copilot/` branch when it works from an issue, and opens a draft pull request. By default, workflows do not run until the code is reviewed and a user with write access clicks **Approve and run workflows**. Finally, the person who asked for the PR cannot approve it, and the agent cannot mark it ready for review, approve it or merge it, so a human must approve and merge once required checks pass. Depending on repository settings, pull requests opened under the agent's own app identity can also need an extra approval before checks run, but the relative order above stays the same.\n\n**Source:** [Risks and mitigations for Copilot cloud agent](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations)",
+    "category": "Use GitHub Copilot responsibly"
+}

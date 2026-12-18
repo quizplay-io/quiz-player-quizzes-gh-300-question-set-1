@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-25-content-filters-all-models",
+    "question": "You are a security architect reviewing Copilot.\nDevelopers in your organization can choose models hosted by different providers.\nYou need to know where Copilot's harmful-content and public-code checks apply when a developer switches from one provider's model to another's.\n\nWhich statement is accurate?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Input requests and output responses pass through Copilot's content filters, whichever provider hosts the model.",
+            "correct": true
+        },
+        {
+            "text": "Content filtering is performed by each model provider, so GitHub's own filters apply only to models that GitHub hosts.",
+            "correct": false
+        },
+        {
+            "text": "Copilot filters the model's output but never the prompt that a developer sends.",
+            "correct": false
+        },
+        {
+            "text": "Public code matching runs only for inline suggestions and is skipped for every chat model.",
+            "correct": false
+        }
+    ],
+    "explanation": "The model hosting reference states that all input requests and output responses processed by Copilot's models continue to pass through Copilot's content filtering systems. These include checks for public-code matches (when applied) and mechanisms to detect and block harmful or offensive content. Study material that talks about a \"proxy\" layer is describing this filtering and post-processing between the model and the user.\n\n**Why not the other options:**\n- **Provider-side filtering** — Copilot's content filters check requests and responses for the models it offers, including those hosted by AWS, Anthropic and Google Cloud.\n- **Output only** — The docs say all input requests and output responses pass through the filters.\n- **Inline suggestions only** — Chat prompts and completions also run through the content filters for public code matching, when that policy is applied.\n\n**Source:** [AI model hosting for GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/model-hosting)",
+    "category": "Understand GitHub Copilot data and architecture"
+}

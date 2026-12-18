@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-15-code-review-comment-review",
+    "question": "You have a repository whose protected branch requires one approving review.\nCopilot reviews a pull request and finds nothing to fix, but the merge button is still blocked.\nYou need to explain why.\n\nWhat is the reason?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Copilot posts a Request changes review whenever it finds no issues, and a person must dismiss it first.",
+            "correct": false
+        },
+        {
+            "text": "Copilot reviews are visible only to the pull request author until a maintainer publishes them.",
+            "correct": false
+        },
+        {
+            "text": "By default, Copilot leaves a Comment review, which does not count toward required approvals.",
+            "correct": true
+        },
+        {
+            "text": "Copilot must be re-requested after every push, and the first review is always discarded.",
+            "correct": false
+        }
+    ],
+    "explanation": "Copilot code review leaves a \"Comment\" review, not an \"Approve\" or \"Request changes\" review. As a result its reviews do not count toward the pull request's required approvals, and a person must still approve. It also does not automatically re-review after new pushes unless automatic review with **Review new pushes** is configured.\n\n**Why not the other options:**\n- **Request changes review** — Copilot does not leave Request changes reviews by default. Its default review type is Comment.\n- **Reviews hidden until published** — Nothing in the documented behavior holds back Copilot's review. It appears as a review on the pull request.\n- **First review discarded** — Re-review is requested manually, or automatically for new pushes if configured. Earlier reviews are not discarded.\n\n**Source:** [Using GitHub Copilot code review](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review)",
+    "category": "Use GitHub Copilot features"
+}

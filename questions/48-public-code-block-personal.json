@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-48-public-code-block-personal",
+    "question": "You are a developer on a personal Copilot Pro subscription and do not get a seat from any organization.\nYou do not want Copilot to show suggestions that match public code.\nYou need to configure this.\n\nWhat should you do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Set Allow GitHub to use my data for AI model training to Disabled.",
+            "correct": false
+        },
+        {
+            "text": "In your Copilot settings on GitHub, set Suggestions matching public code to Block.",
+            "correct": true
+        },
+        {
+            "text": "Add a content exclusion rule with `\"*\":` and `- \"**\"`.",
+            "correct": false
+        },
+        {
+            "text": "Set Copilot access to Bing to Disabled.",
+            "correct": false
+        }
+    ],
+    "explanation": "Your personal Copilot settings on GitHub include **Suggestions matching public code**, with Allow and Block options. With Block, in most Copilot products, Copilot checks each suggestion plus about 150 characters of surrounding code against public code on GitHub, and a match or near match is not shown. Members who get a seat from an organization cannot change this setting, because it is inherited.\n\n**Why not the other options:**\n- **Model training setting** — This controls whether your data is used for training. It does not filter suggestions.\n- **Content exclusion** — Content exclusion is not available on Pro, and it would stop Copilot from using your files rather than filter matching suggestions.\n- **Bing setting** — This controls web search in chat and does not affect matching code in suggestions.\n\n**Source:** [Managing GitHub Copilot policies as an individual subscriber](https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

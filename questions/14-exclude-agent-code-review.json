@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-14-exclude-agent-code-review",
+    "question": "You have a path-specific instructions file, `.github/instructions/tests.instructions.md`, with `applyTo: \"tests/**\"`.\nThe file contains guidance for writing tests that Copilot cloud agent should follow, but it should not influence Copilot code review.\nYou need to change the file without moving it.\n\nWhat should you do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Add `excludeAgent: \"cloud-agent\"` to the file's frontmatter.",
+            "correct": false
+        },
+        {
+            "text": "Move the guidance into `.github/copilot-instructions.md`.",
+            "correct": false
+        },
+        {
+            "text": "Rename the file to `tests.prompt.md`.",
+            "correct": false
+        },
+        {
+            "text": "Add `excludeAgent: \"code-review\"` to the file's frontmatter.",
+            "correct": true
+        }
+    ],
+    "explanation": "In a path-specific instructions file, the optional `excludeAgent` frontmatter keyword accepts `\"code-review\"` or `\"cloud-agent\"` and prevents that agent from using the file. If it is omitted, both Copilot code review and Copilot cloud agent (formerly the coding agent) use the instructions. Note that code review reads instructions from the pull request's head branch, so you can test changes in the same PR.\n\n**Why not the other options:**\n- **`cloud-agent` value** — That hides the file from the cloud agent and leaves it visible to code review, which is the opposite of the requirement.\n- **Repository-wide file** — Repository-wide instructions are read by both the cloud agent and code review, so this does not exclude code review.\n- **Prompt file** — A prompt file is invoked on demand in chat. The cloud agent would no longer receive the guidance automatically.\n\n**Source:** [Adding repository custom instructions for GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions)",
+    "category": "Use GitHub Copilot features"
+}

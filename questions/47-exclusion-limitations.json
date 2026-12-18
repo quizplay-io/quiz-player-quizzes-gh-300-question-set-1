@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-47-exclusion-limitations",
+    "type": "multi",
+    "question": "Your security team plans to rely on Copilot content exclusion to protect a file that holds sensitive configuration.\nThey ask what the feature does not guarantee.\nYou need to identify accurate limitations.\n\nWhich two statements are accurate?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "The IDE may still provide semantic information from an excluded file indirectly, such as type information and hover definitions.",
+            "correct": true
+        },
+        {
+            "text": "Chat and agent exclusion is not supported in Xcode or Eclipse, although inline suggestions exclusion is.",
+            "correct": true
+        },
+        {
+            "text": "Exclusion rules also cover symbolic links that point to an excluded file, and files on remote file systems.",
+            "correct": false
+        },
+        {
+            "text": "Third-party MCP servers are guaranteed to respect the exclusion rules that GitHub enforces.",
+            "correct": false
+        }
+    ],
+    "explanation": "Content exclusion is not a filesystem security boundary. Copilot may use semantic information that the IDE supplies indirectly, such as type information, hover-over definitions and build configuration. Support also varies by client: chat and agent exclusion is not supported in Xcode or Eclipse, and Azure Data Studio does not support exclusion for inline suggestions. Use operating-system permissions and access controls for real protection.\n\n**Why not the other options:**\n- **Symlinks and remote file systems** — Content exclusions currently do not apply to symbolic links or to repositories on remote file systems.\n- **MCP guarantee** — Exclusion is a guardrail for tools that GitHub controls, and is not guaranteed to be respected by third-party MCP servers or clients.\n\n**Source:** [Content exclusion for GitHub Copilot](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/content-exclusion)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

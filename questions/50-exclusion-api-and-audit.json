@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-50-exclusion-api-and-audit",
+    "type": "multi",
+    "question": "You are an organization owner.\nYou need to manage content exclusion rules programmatically across several repositories, and to be able to review who changes them.\n\nWhich two actions should you take?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Manage the rules with the content exclusion REST API, which organization and enterprise owners can use.",
+            "correct": true
+        },
+        {
+            "text": "Grant everyone the Maintain role so that all developers can edit repository exclusion settings directly.",
+            "correct": false
+        },
+        {
+            "text": "Stream each developer's IDE prompt history into the audit log so that edits can be traced.",
+            "correct": false
+        },
+        {
+            "text": "Review changes in the audit log, where edits appear as `copilot.content_exclusion_changed` events.",
+            "correct": true
+        }
+    ],
+    "explanation": "Organization owners and enterprise owners can manage content exclusions through the GitHub REST API. Changes to exclusion settings at repository, organization and enterprise level are logged as `copilot.content_exclusion_changed` audit log events, reachable from the settings page's last-changed link or by searching the audit log. Only repository administrators, organization owners and enterprise owners can edit the rules.\n\n**Why not the other options:**\n- **Maintain role** — People with the Maintain role can view repository exclusion settings but cannot edit them.\n- **IDE prompt history** — The audit log does not include client session data such as locally sent prompts.\n\n**Source:** [Reviewing changes to content exclusions](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/review-changes)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

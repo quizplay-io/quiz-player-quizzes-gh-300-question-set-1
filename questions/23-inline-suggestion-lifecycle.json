@@ -1,0 +1,21 @@
+{
+    "id": "gh300-s1-23-inline-suggestion-lifecycle",
+    "type": "ordering",
+    "question": "You are explaining how Copilot produces an inline suggestion in an IDE.\nYou need to put the stages of the lifecycle of a suggestion in the order in which they occur.\n\nMove the appropriate actions to the answer area and arrange them in the correct order.",
+    "items": [
+        "Code around the cursor is combined with context such as snippets from open tabs into a prompt",
+        "The response is shown inline as a visually distinct suggestion",
+        "A large language model analyzes the prompt",
+        "The model generates a response, such as a completion or a proposed edit",
+        "You explicitly accept the suggestion, and it is applied to the file"
+    ],
+    "correctOrder": [
+        "Code around the cursor is combined with context such as snippets from open tabs into a prompt",
+        "A large language model analyzes the prompt",
+        "The model generates a response, such as a completion or a proposed edit",
+        "The response is shown inline as a visually distinct suggestion",
+        "You explicitly accept the suggestion, and it is applied to the file"
+    ],
+    "explanation": "The application card describes a four-stage pipeline: **input processing** (surrounding code plus context such as open tabs is pre-processed and sent to the model as a prompt), **language model analysis**, **response generation**, and **output formatting** (the response is presented inline, visually distinct, and applied only if you explicitly accept it). Generated suggestions also run through content filters before they reach you, and acceptance is the final step because nothing changes in your files until you choose it. Older Microsoft training material calls part of this layer the proxy service.\n\n**Source:** [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)",
+    "category": "Understand GitHub Copilot data and architecture"
+}

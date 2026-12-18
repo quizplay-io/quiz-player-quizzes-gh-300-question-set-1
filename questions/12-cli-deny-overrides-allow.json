@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-12-cli-deny-overrides-allow",
+    "question": "You are running Copilot CLI unattended in a CI job with `-p`.\nThe task needs to run Git commands such as `git status` and `git diff`, but the job must never run `git push`.\nYou need to configure tool permissions to meet both requirements.\n\nWhich options should you use?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "`--allow-tool='shell(git:*)'` only",
+            "correct": false
+        },
+        {
+            "text": "`--allow-tool='shell(git:*)' --deny-tool='shell(git push)'`",
+            "correct": true
+        },
+        {
+            "text": "`--allow-tool='shell(git push)' --deny-tool='shell(git:*)'`",
+            "correct": false
+        },
+        {
+            "text": "`--allow-all --available-tools=shell`",
+            "correct": false
+        }
+    ],
+    "explanation": "`--allow-tool` lets the model use matching tools without a prompt, and `--deny-tool` blocks them. The pattern `shell(git:*)` matches the `git` stem followed by a space, so it covers `git status` and `git diff`, and also `git push`. Adding `--deny-tool='shell(git push)'` carves out the exception, because deny rules always take precedence over allow rules, even with `--allow-all` or a saved approval. For automation, GitHub recommends granting the minimum permissions.\n\n**Why not the other options:**\n- **Allow rule only** — `shell(git:*)` also matches `git push`, so the push would be permitted.\n- **Reversed rules** — Deny rules always take precedence, so denying `git:*` blocks every Git command, including the ones you need.\n- **Allow all** — `--allow-all` grants every permission, and `--available-tools=shell` only limits which tools the model sees. Nothing blocks `git push`.\n\n**Source:** [Allowing tools in GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/allowing-tools)",
+    "category": "Use GitHub Copilot features"
+}

@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-49-few-suggestions-duplication-detection",
+    "question": "You have a developer in VS Code who receives few or no inline suggestions while writing common boilerplate.\nThe file is not covered by any content exclusion rule, and the organization policy for suggestions matching public code is Blocked.\nYou need to identify the most likely cause.\n\nWhat is the cause?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Duplication detection is blocking suggestions that match public code.",
+            "correct": true
+        },
+        {
+            "text": "A content exclusion rule is removing the file from Copilot's context.",
+            "correct": false
+        },
+        {
+            "text": "Telemetry is disabled in the IDE, which stops suggestions from being returned.",
+            "correct": false
+        },
+        {
+            "text": "Agent mode is selected in chat, which turns off inline suggestions.",
+            "correct": false
+        }
+    ],
+    "explanation": "The docs note that if you receive limited or no suggestions, you may have duplication detection enabled, which is the Block setting for suggestions matching public code. Matches are rare across suggestions overall, but boilerplate that is common in open-source code is exactly the kind of output most likely to match, so it is the case where blocking is noticeable. Allowing matches with code references, where policy permits, would show them with details.\n\n**Why not the other options:**\n- **Content exclusion** — The scenario states that no rule covers the file.\n- **Telemetry disabled** — Telemetry affects the `last_activity_at` reporting, not whether suggestions are produced.\n- **Agent mode** — Chat mode does not turn off inline suggestions.\n\n**Source:** [Getting code suggestions in your IDE](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/get-ide-code-suggestions)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

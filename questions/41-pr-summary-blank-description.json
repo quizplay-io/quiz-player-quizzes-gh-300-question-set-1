@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-41-pr-summary-blank-description",
+    "question": "You open a pull request and type draft notes into the description.\nYou then use the Copilot actions menu in the description field and select Summary.\nThe generated summary ignores your notes.\nYou need to explain what happened and how to get the best result.\n\nWhat should you do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Start from a blank description, because Copilot does not take existing description content into account.",
+            "correct": true
+        },
+        {
+            "text": "Move your notes into a code review comment, because summaries are built only from review comments.",
+            "correct": false
+        },
+        {
+            "text": "Add your notes to `.github/copilot-instructions.md`, because summaries are built from instruction files.",
+            "correct": false
+        },
+        {
+            "text": "Request a Copilot code review first, because a summary appears only after a review is posted.",
+            "correct": false
+        }
+    ],
+    "explanation": "Copilot can summarize a pull request in the description field or as a comment. The docs note that it does not take any existing content in the description into account, so start with a blank description for best results. Review the generated summary carefully and add context before you save it.\n\n**Why not the other options:**\n- **Use review comments** — A summary describes what changed in the pull request. It is not built from review comments.\n- **Instruction file** — The documented guidance concerns the pull request description field, not instruction files.\n- **Review first** — The Summary action does not require a code review. It is run from the description or a comment.\n\n**Source:** [Creating a pull request summary with GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}

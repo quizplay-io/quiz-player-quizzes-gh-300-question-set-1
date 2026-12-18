@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-43-exclusion-plan-availability",
+    "question": "You are a developer on a personal Copilot Pro subscription.\nYou want to prevent Copilot from using `/config/prod.json` in your own personal repository.\nYou need to know whether content exclusion can do this.\n\nWhich statement is correct?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Pro supports content exclusion, and you can add the path in the repository's Copilot settings.",
+            "correct": false
+        },
+        {
+            "text": "Content exclusion for a personal account is configured on the Copilot page of your personal settings.",
+            "correct": false
+        },
+        {
+            "text": "Content exclusion is available only on Business and Enterprise, and repository-level rules apply only to organization-owned repositories.",
+            "correct": true
+        },
+        {
+            "text": "An organization owner can exclude the path for you, even though your seat is not from that organization.",
+            "correct": false
+        }
+    ],
+    "explanation": "Content exclusion is part of Copilot Business and Copilot Enterprise. Repository-level exclusion is available only for repositories owned by an organization with Copilot enabled, not personal repositories, even if the owner has an organization-provided seat. Rules are configured by repository administrators, organization owners and enterprise owners.\n\n**Why not the other options:**\n- **Pro supports it** — Content exclusion is a Copilot Business and Enterprise feature, so the settings are not available on Pro.\n- **Personal settings** — There are no personal-account exclusion rules. Rules are set by repository administrators, organization owners or enterprise owners.\n- **Org rule covers you** — Organization rules apply to users who are assigned a Copilot seat through that organization.\n\n**Source:** [Excluding content from GitHub Copilot](https://docs.github.com/en/copilot/how-tos/configure-content-exclusion/exclude-content-from-copilot)",
+    "category": "Configure privacy, content exclusions, and safeguards"
+}

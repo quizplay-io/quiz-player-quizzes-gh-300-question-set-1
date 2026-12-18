@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-02-report-offensive-chat-output",
+    "question": "You have a developer who is using Copilot Chat in an IDE.\nA response contains offensive content.\nYou need to report the problem to the team at GitHub that handles it.\n\nWhat should you do?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Set suggestions matching public code to Block in your personal Copilot settings.",
+            "correct": false
+        },
+        {
+            "text": "Add the files used in the conversation to a content exclusion rule.",
+            "correct": false
+        },
+        {
+            "text": "Clear the conversation with `/clear` and continue, because content filters already handled the output.",
+            "correct": false
+        },
+        {
+            "text": "Send the details to copilot-safety@github.com.",
+            "correct": true
+        }
+    ],
+    "explanation": "The Copilot Chat application card describes a content filtering system that detects and prevents harmful output, and says that if you encounter offensive content you should report it to `copilot-safety@github.com`. Reporting feeds back into improving the safeguards.\n\n**Why not the other options:**\n- **Public code setting** — This setting filters suggestions that match public code. It does not report harmful output to GitHub.\n- **Content exclusion** — Content exclusion stops Copilot from using the files. It does not report anything, and the offensive output would not be reviewed.\n- **Clear and continue** — Clearing the chat discards the evidence and reports nothing. The docs say to report offensive content you encounter.\n\n**Source:** [Responsible use of GitHub Copilot Chat](https://docs.github.com/en/copilot/responsible-use/chat)",
+    "category": "Use GitHub Copilot responsibly"
+}

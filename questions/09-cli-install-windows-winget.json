@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-09-cli-install-windows-winget",
+    "question": "You have a Windows 11 workstation with PowerShell and no Node.js installed.\nYour GitHub account has an active Copilot subscription.\nYou need to install Copilot CLI with a package manager, without installing another runtime first.\n\nWhich command should you run?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "`winget install GitHub.Copilot`",
+            "correct": true
+        },
+        {
+            "text": "`brew install --cask copilot-cli`",
+            "correct": false
+        },
+        {
+            "text": "`curl -fsSL https://gh.io/copilot-install | bash`",
+            "correct": false
+        },
+        {
+            "text": "`npm install -g @github/copilot`",
+            "correct": false
+        }
+    ],
+    "explanation": "On Windows, Copilot CLI can be installed with WinGet (`winget install GitHub.Copilot`) or with npm. WinGet needs no extra runtime, while npm requires Node.js 22 or later. Homebrew and the install script are for macOS and Linux. The CLI needs PowerShell on Windows (Windows PowerShell 5.1 also works), and on first launch you sign in with `/login`.\n\n**Why not the other options:**\n- **Homebrew** — Homebrew is documented for macOS and Linux, not Windows.\n- **Install script** — The install script is documented for macOS and Linux only.\n- **npm** — npm works on all platforms, but it requires Node.js 22 or later, which this machine does not have.\n\n**Source:** [Installing GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli)",
+    "category": "Use GitHub Copilot features"
+}

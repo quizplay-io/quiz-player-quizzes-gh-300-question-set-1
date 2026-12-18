@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-24-training-data-by-plan",
+    "question": "You are a consultant who uses a Copilot Business seat provided by a client organization, and a personal Copilot Pro subscription for your own projects.\nThe client's legal team asks whether GitHub uses prompts, code and outputs from these accounts to train AI models.\nYou need to give an accurate answer.\n\nWhat should you say?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Neither plan's data is used for training, because zero data retention agreements with model providers cover GitHub's own training.",
+            "correct": false
+        },
+        {
+            "text": "Business prompts, code and outputs are not used for training, but individual-plan data may be, depending on user settings.",
+            "correct": true
+        },
+        {
+            "text": "Business data may be used for training unless the organization owner enables a policy to opt out.",
+            "correct": false
+        },
+        {
+            "text": "Both plans' data may be used for training, but Business seats can prevent it by adding content exclusion rules.",
+            "correct": false
+        }
+    ],
+    "explanation": "GitHub does not use Copilot Business or Copilot Enterprise prompts, code or outputs to train AI models. For individual subscribers (Free, Pro, Pro+ and Max), GitHub may use interaction data to train and improve models, in line with the user's settings. Individuals can switch off \"Allow GitHub to use my data for AI model training\", a setting that is not shown to accounts holding a Business or Enterprise license.\n\n**Why not the other options:**\n- **Zero data retention covers both** — Those agreements restrict what model providers may do. GitHub's own use of individual-plan data is a separate matter governed by user settings.\n- **Opt-out policy** — GitHub does not use Copilot Business or Enterprise customer data to train models, and no opt-out is needed.\n- **Content exclusion as opt-out** — Content exclusion controls which files Copilot uses. It is not a training opt-out, and Business data is not used for training anyway.\n\n**Source:** [AI model hosting for GitHub Copilot](https://docs.github.com/en/copilot/reference/ai-models/model-hosting)",
+    "category": "Understand GitHub Copilot data and architecture"
+}

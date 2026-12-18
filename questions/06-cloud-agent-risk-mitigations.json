@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-06-cloud-agent-risk-mitigations",
+    "type": "matching",
+    "question": "You are documenting the built-in protections of Copilot cloud agent (formerly called the Copilot coding agent) for a security review.\nYou need to pair each risk with the mitigation that GitHub documents for it.\n\nTo answer, match each item on the left to the appropriate target on the right. Each target is used once.",
+    "sourceItems": [
+        "A user hides instructions in an HTML comment inside an issue assigned to the agent",
+        "The agent could leak code or secrets to an external site",
+        "The agent could overwrite long-lived branches in the repository",
+        "Administrators cannot tell which commits came from the agent or who asked for them"
+    ],
+    "targetSlots": [
+        "The agent can push only to one branch, and branch protections still apply",
+        "Commits are authored by Copilot, signed, and list the requester as co-author",
+        "Hidden characters are filtered out before input reaches the agent",
+        "Access to the internet is restricted by the agent firewall"
+    ],
+    "correctMapping": [
+        2,
+        3,
+        0,
+        1
+    ],
+    "explanation": "Each risk has a documented, built-in mitigation:\n- **Prompt injection**: hidden characters, such as text in an HTML comment, are filtered out before user input is passed to the agent.\n- **Sensitive information**: GitHub restricts the agent's access to the internet through a firewall.\n- **Pushing code**: the agent can push to a single branch (the PR branch, or a new `copilot/` branch), it cannot run `git push` itself, and branch protections and required checks still apply.\n- **Loss of visibility**: commits are authored by Copilot with the requester as co-author, are signed so they show as Verified, and link to the session logs.\n\n**Source:** [Risks and mitigations for Copilot cloud agent](https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations)",
+    "category": "Use GitHub Copilot responsibly"
+}

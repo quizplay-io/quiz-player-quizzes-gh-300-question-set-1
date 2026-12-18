@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-36-tests-command-edge-cases",
+    "question": "You have a Python function `validate_price` that raises an error for prices of 0 or less, and for prices above 1000.\nYou need Copilot Chat to generate unit tests that cover valid input, invalid input and the boundary values.\n\nWhich approach should you use?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Select the function and enter `/fixTestFailure` so Copilot creates the missing tests.",
+            "correct": false
+        },
+        {
+            "text": "Select the function and enter `/tests` with a prompt asking for success, failure and edge-case tests.",
+            "correct": true
+        },
+        {
+            "text": "Select the function and enter `/explain`, then copy the explanation into a test file.",
+            "correct": false
+        },
+        {
+            "text": "Select the function and enter `/fix` so Copilot proposes fixes for the selected code.",
+            "correct": false
+        }
+    ],
+    "explanation": "The `/tests` slash command generates unit tests for the selected code. GitHub's example prompt is: \"/tests Generate unit tests for this function. Validate both success and failure, and include edge cases.\" For the function here, that yields tests for zero, negative, above-limit and boundary prices, using assertions such as `assertRaises`. Review and run the generated tests before relying on them.\n\n**Why not the other options:**\n- **`/fixTestFailure`** — This command finds and fixes a failing test. It does not generate a new test suite.\n- **`/explain`** — `/explain` describes how code works. The output is prose, not tests with assertions.\n- **`/fix`** — `/fix` proposes fixes for problems in the selected code, and there is no problem to fix here.\n\n**Source:** [Generating unit tests](https://docs.github.com/en/copilot/tutorials/copilot-cookbook/testing-code/generate-unit-tests)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}

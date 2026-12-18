@@ -1,0 +1,19 @@
+{
+    "id": "gh300-s1-34-test-first-prompt-sequence",
+    "type": "ordering",
+    "question": "You need Copilot to write a function whose behavior is described only informally.\nYou want to follow GitHub's guidance on using unit tests as examples in prompts, and the tests must be correct before any implementation is generated.\nYou need to put the steps in the correct order.\n\nMove the appropriate actions to the answer area and arrange them in the correct order.",
+    "items": [
+        "Describe the function's inputs, outputs and rules, and ask Copilot to write unit tests for it",
+        "Review the generated tests and correct any that misstate the rules",
+        "Run the tests against the generated function and review the result",
+        "Ask Copilot to write the function that those unit tests describe"
+    ],
+    "correctOrder": [
+        "Describe the function's inputs, outputs and rules, and ask Copilot to write unit tests for it",
+        "Review the generated tests and correct any that misstate the rules",
+        "Ask Copilot to write the function that those unit tests describe",
+        "Run the tests against the generated function and review the result"
+    ],
+    "explanation": "GitHub's guidance says unit tests can serve as examples: before writing your function, use Copilot to write unit tests for it, then ask Copilot to write a function described by those tests. Reviewing the tests in between matters because they now define the expected behavior, and running the tests at the end validates the generated function, in line with the guidance to review Copilot's output like a colleague's work.\n\n**Source:** [Prompt engineering for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering)",
+    "category": "Apply prompt engineering and context crafting"
+}

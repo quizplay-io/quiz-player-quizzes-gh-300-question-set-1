@@ -1,0 +1,21 @@
+{
+    "id": "gh300-s1-42-cli-implement-feature-workflow",
+    "type": "ordering",
+    "question": "You use Copilot CLI to implement a feature that is described in a GitHub issue.\nYou need to follow GitHub's documented workflow, in the correct order.\n\nMove the appropriate actions to the answer area and arrange them in the correct order.",
+    "items": [
+        "Reference the issue so Copilot CLI pulls its details into the session context",
+        "Use `/plan` to draft an implementation plan, and revise it",
+        "Ask Copilot CLI to open a pull request",
+        "Have Copilot CLI generate and run tests for the new code",
+        "Approve the plan, and steer the implementation if it goes in the wrong direction"
+    ],
+    "correctOrder": [
+        "Reference the issue so Copilot CLI pulls its details into the session context",
+        "Use `/plan` to draft an implementation plan, and revise it",
+        "Approve the plan, and steer the implementation if it goes in the wrong direction",
+        "Have Copilot CLI generate and run tests for the new code",
+        "Ask Copilot CLI to open a pull request"
+    ],
+    "explanation": "GitHub's workflow is: pull the issue into context (Copilot CLI uses the GitHub MCP server to fetch it), switch to plan mode with `/plan` and review the plan before touching files, approve the plan and steer if the CLI heads in the wrong direction, generate and run tests, and then open a pull request. Planning before coding and testing before the pull request keeps changes reviewable.\n\n**Source:** [Implementing a feature with GitHub Copilot CLI](https://docs.github.com/en/copilot/tutorials/copilot-cookbook/generate-code/implement-a-feature)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}

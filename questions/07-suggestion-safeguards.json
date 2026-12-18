@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-07-suggestion-safeguards",
+    "type": "multi",
+    "question": "You are briefing a security team on the safeguards in Copilot inline suggestions.\nThe team wants to know which safeguards address two specific concerns: suggestions that match publicly available code, and changes being applied to files without anyone looking at them.\n\nWhich two safeguards should you cite?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Content exclusion rules, which keep Copilot from using files that an administrator lists in settings.",
+            "correct": false
+        },
+        {
+            "text": "Duplication detection, which identifies suggestions that match public code so they can be blocked or referenced.",
+            "correct": true
+        },
+        {
+            "text": "The audit log, which records every prompt that users send from their local IDEs to the service.",
+            "correct": false
+        },
+        {
+            "text": "Human-in-the-loop acceptance: suggestions are visually distinct and applied only when you explicitly accept them.",
+            "correct": true
+        }
+    ],
+    "explanation": "The application card lists four safety layers: scoped input and output processing, content and code safety filters, public code matching through a duplication detection system, and human oversight. Duplication detection addresses matches to public code, and the explicit-accept model means no code change occurs without deliberate user action. Content exclusion and audit logs are governance features, and neither addresses these two concerns directly.\n\n**Why not the other options:**\n- **Content exclusion rules** — Exclusions control which files Copilot may use as context. They do not detect public code matches or gate who applies a suggestion.\n- **The audit log** — The audit log records plan, policy and agent events. It does not include local client prompts.\n\n**Source:** [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)",
+    "category": "Use GitHub Copilot responsibly"
+}

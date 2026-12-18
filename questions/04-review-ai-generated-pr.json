@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-04-review-ai-generated-pr",
+    "type": "multi",
+    "question": "You are reviewing a large pull request that Copilot agent mode wrote.\nIt adds two third-party packages and changes several existing tests.\nYou need to validate the change by following GitHub's guidance for reviewing AI-generated code.\n\nWhich two actions should you perform?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "Accept tests that were deleted or skipped when the change summary explains that they were failing.",
+            "correct": false
+        },
+        {
+            "text": "Treat a Copilot code review with no comments as equivalent to a human approval.",
+            "correct": false
+        },
+        {
+            "text": "Run the automated tests and static analysis tools, such as CodeQL, before assessing anything else.",
+            "correct": true
+        },
+        {
+            "text": "Confirm that the new packages really exist, are maintained, and have licenses compatible with your project.",
+            "correct": true
+        }
+    ],
+    "explanation": "GitHub's eight-step approach starts with functional checks: make sure the code compiles, tests pass, and tools such as CodeQL and Dependabot report no new issues. It also asks you to scrutinize dependencies, because AI can suggest hallucinated or suspicious packages (including slopsquatting) or ones with incompatible licenses.\n\n**Why not the other options:**\n- **Accept deleted or skipped tests** — The guidance tells reviewers to watch for tests that were deleted or skipped instead of fixed.\n- **Treat no comments as approval** — Copilot leaves a Comment review by default, and the guidance calls for human review and collaborative checks.\n\n**Source:** [Reviewing AI-generated code](https://docs.github.com/en/copilot/tutorials/review-ai-generated-code)",
+    "category": "Use GitHub Copilot responsibly"
+}

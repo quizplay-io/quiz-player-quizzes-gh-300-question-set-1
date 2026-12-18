@@ -1,0 +1,28 @@
+{
+    "id": "gh300-s1-31-chat-variables-participants-commands",
+    "type": "matching",
+    "question": "You are teaching developers how to steer Copilot Chat in VS Code with participants, variables and slash commands.\nYou need to pair each goal with the item that achieves it.\n\nTo answer, match each item on the left to the appropriate target on the right. Each target is used once.",
+    "sourceItems": [
+        "Ask for help creating or debugging shell commands in the integrated terminal",
+        "Include the content of the current file in your prompt",
+        "Generate unit tests for the code you selected",
+        "Include only the text that you have highlighted",
+        "Find and fix a failing test"
+    ],
+    "targetSlots": [
+        "`/fixTestFailure`",
+        "`/tests`",
+        "`#file`",
+        "`#selection`",
+        "`@terminal`"
+    ],
+    "correctMapping": [
+        4,
+        2,
+        1,
+        3,
+        0
+    ],
+    "explanation": "In VS Code chat:\n- `@terminal` is a chat participant with context about the terminal shell and its contents.\n- `#file` is a chat variable that includes the current file's content.\n- `/tests` is a slash command that generates unit tests for the selected code.\n- `#selection` is a variable that includes the currently selected text.\n- `/fixTestFailure` is a slash command that finds and fixes a failing test.\nParticipants start with `@`, variables with `#`, and slash commands with `/`.\n\n**Source:** [GitHub Copilot Chat cheat sheet](https://docs.github.com/en/copilot/reference/chat-cheat-sheet)",
+    "category": "Apply prompt engineering and context crafting"
+}

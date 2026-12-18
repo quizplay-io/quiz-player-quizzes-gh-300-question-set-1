@@ -1,0 +1,25 @@
+{
+    "id": "gh300-s1-20-subagent-behavior",
+    "type": "multi",
+    "question": "You use Copilot agent mode in VS Code.\nLong research output is filling the context window of your main chat session.\nYou need to delegate the research to a subagent.\n\nWhich two statements describe how subagents behave?\n\nEach correct answer presents part of the solution. Select two.",
+    "options": [
+        {
+            "text": "A subagent works in its own isolated context window and returns its final result to the main chat session.",
+            "correct": true
+        },
+        {
+            "text": "A subagent can create its own subagents, which lets it split large research tasks into smaller ones.",
+            "correct": false
+        },
+        {
+            "text": "Subagents are supported in Visual Studio, JetBrains IDEs, Xcode and Eclipse, but not in VS Code.",
+            "correct": false
+        },
+        {
+            "text": "Copilot can pick a subagent automatically from your request and agent descriptions, or you can call one in your prompt.",
+            "correct": true
+        }
+    ],
+    "explanation": "Subagents delegate a complex task to an isolated agent with its own context window, so large amounts of information don't clutter your main session. The subagent runs without pausing for feedback and reports back to the main chat. Invocation can be automatic (Copilot analyzes your request and available agents) or direct (for example, \"Use the testing subagent...\").\n\n**Why not the other options:**\n- **Nested subagents** — Subagents use the same tools and model as the main session, but they cannot create other subagents.\n- **Availability** — Subagents are available in VS Code, JetBrains IDEs, Xcode and Eclipse, and not currently in Visual Studio.\n\n**Source:** [Using subagents in your IDE](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-subagents)",
+    "category": "Use GitHub Copilot features"
+}

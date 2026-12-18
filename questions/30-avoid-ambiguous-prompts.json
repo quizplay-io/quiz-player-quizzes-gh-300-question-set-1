@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-30-avoid-ambiguous-prompts",
+    "question": "You are in a Copilot Chat conversation in which Copilot has just generated an implementation of `createUser`.\nYou typed \"What does this do?\" and Copilot answered about the whole open file.\nYou need to ask again so that Copilot answers about the intended code.\n\nWhich prompt should you use?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "What does this code do? Remember to always focus on the right part.",
+            "correct": false
+        },
+        {
+            "text": "Explain it again, but be more careful this time.",
+            "correct": false
+        },
+        {
+            "text": "What does everything above do?",
+            "correct": false
+        },
+        {
+            "text": "What does the `createUser` function do?",
+            "correct": true
+        }
+    ],
+    "explanation": "GitHub's guidance is to avoid ambiguous terms such as \"this\", which could mean the current file, the last response or a particular code block. Name the function, or say \"the code in your last response\". You should also state rules and requirements directly, for example \"Return the result as JSON\", rather than as meta-instructions.\n\n**Why not the other options:**\n- **Meta-instruction** — It is still ambiguous, and stating rules as meta-instructions is less effective than stating the requirement directly.\n- **Ask for more care** — Nothing identifies which code to explain, so the same ambiguity remains.\n- **Everything above** — \"Everything above\" is vague and may cover the whole conversation rather than the single function.\n\n**Source:** [Prompt engineering for GitHub Copilot](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering)",
+    "category": "Apply prompt engineering and context crafting"
+}

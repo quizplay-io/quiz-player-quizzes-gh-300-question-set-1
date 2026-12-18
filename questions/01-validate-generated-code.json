@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-01-validate-generated-code",
+    "question": "You have a development team that uses Copilot inline suggestions to write data-access code.\nA teammate proposes merging Copilot-generated changes without a human review, because Copilot applies content filters that block insecure code.\nYou need to respond to the proposal.\n\nWhat should you say?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Filters reduce risk but guarantee nothing, and the user remains responsible for reviewing and testing the generated code.",
+            "correct": true
+        },
+        {
+            "text": "Review can be skipped when suggestions matching public code are set to Block, because that setting also screens for vulnerabilities.",
+            "correct": false
+        },
+        {
+            "text": "Review can be skipped on Copilot Business or Enterprise, because GitHub takes responsibility for vulnerabilities and bugs on those plans.",
+            "correct": false
+        },
+        {
+            "text": "Review is needed only when a suggestion shows a public code reference, because that is the only risk the documentation lists.",
+            "correct": false
+        }
+    ],
+    "explanation": "Copilot's pipeline includes content and code safety filters, but the application card is explicit that suggestions can be inaccurate or insecure. Users are responsible for reviewing and validating suggestions, and \"users assume all risks associated with generated code including security vulnerabilities, bugs, and IP infringement.\" Treat Copilot as a tool, not a replacement for human review, testing and secure-coding practices.\n\n**Why not the other options:**\n- **Block setting for public code** — That setting only blocks or annotates suggestions that match public code. It does not check for security flaws or bugs.\n- **GitHub takes responsibility** — The application card says users assume all risks of generated code, including security vulnerabilities, bugs and IP infringement.\n- **Only public code references** — The documented limitations also include security risks, inaccurate code, bias and limited scope, none of which depend on code references.\n\n**Source:** [Responsible use of GitHub Copilot inline suggestions](https://docs.github.com/en/copilot/responsible-use/inline-suggestions)",
+    "category": "Use GitHub Copilot responsibly"
+}

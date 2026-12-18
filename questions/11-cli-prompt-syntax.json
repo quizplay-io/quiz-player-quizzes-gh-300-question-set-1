@@ -1,0 +1,28 @@
+{
+    "id": "gh300-s1-11-cli-prompt-syntax",
+    "type": "matching",
+    "question": "You are teaching a colleague the input shortcuts in Copilot CLI.\nYou need to pair each task with the syntax that performs it.\n\nTo answer, match each item on the left to the appropriate target on the right. Each target is used once.",
+    "sourceItems": [
+        "Add GitHub issue 482 to the conversation context",
+        "Run `git status` in your local shell without sending it to Copilot or adding it to the conversation",
+        "Include the contents of `src/app.js` in the context",
+        "Cycle between standard, plan and autopilot mode",
+        "Run one prompt non-interactively and then exit"
+    ],
+    "targetSlots": [
+        "`!git status`",
+        "`copilot -p \"PROMPT\"`",
+        "`#482`",
+        "Shift+Tab",
+        "`@src/app.js`"
+    ],
+    "correctMapping": [
+        2,
+        0,
+        4,
+        3,
+        1
+    ],
+    "explanation": "The command reference documents each shortcut:\n- `#NUMBER` includes a GitHub issue or pull request.\n- `!COMMAND` runs a command in your local shell, bypassing Copilot, and neither the command nor its output is added to the conversation.\n- `@FILENAME` includes file contents.\n- Shift+Tab cycles between standard, plan and autopilot mode.\n- `-p` (or `--prompt`) executes a prompt programmatically and exits when it completes.\n\n**Source:** [GitHub Copilot CLI command reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)",
+    "category": "Use GitHub Copilot features"
+}

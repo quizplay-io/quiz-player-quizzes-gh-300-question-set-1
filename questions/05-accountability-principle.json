@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-05-accountability-principle",
+    "question": "You lead a team that is adopting Copilot.\nYour policy requires a named engineer to review and sign off on every Copilot-generated change, so that a person, not the tool, answers for what ships.\nYou need to identify the Microsoft responsible AI principle that the policy most directly implements.\n\nWhich principle should you choose?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "Accountability",
+            "correct": true
+        },
+        {
+            "text": "Transparency",
+            "correct": false
+        },
+        {
+            "text": "Fairness",
+            "correct": false
+        },
+        {
+            "text": "Inclusiveness",
+            "correct": false
+        }
+    ],
+    "explanation": "Microsoft's six responsible AI principles are fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability. Accountability means people remain responsible for AI systems and their outcomes. Requiring a named human reviewer for Copilot output keeps responsibility with the team. GitHub Docs does not list the six principles, so this item draws on the Microsoft Learn module that the study guide cites.\n\n**Why not the other options:**\n- **Transparency** — Transparency is about people understanding how an AI system works and what its limits are. It is not about who is answerable for the result.\n- **Fairness** — Fairness is about treating people equitably and avoiding biased outcomes, which is not what a sign-off policy addresses.\n- **Inclusiveness** — Inclusiveness is about designing for people of all abilities and backgrounds. A review sign-off does not address it.\n\n**Source:** [Responsible AI with GitHub Copilot (Microsoft Learn)](https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/)",
+    "category": "Use GitHub Copilot responsibly"
+}

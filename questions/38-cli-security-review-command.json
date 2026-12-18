@@ -1,0 +1,24 @@
+{
+    "id": "gh300-s1-38-cli-security-review-command",
+    "question": "You have uncommitted changes in a repository and Copilot CLI is open in the same directory.\nBefore you open a pull request, you want a prioritized list of vulnerability findings, with remediation suggestions, for only those changes.\n\nWhich slash command should you use?\n\nSelect only one answer.",
+    "options": [
+        {
+            "text": "`/delegate`",
+            "correct": false
+        },
+        {
+            "text": "`/fleet`",
+            "correct": false
+        },
+        {
+            "text": "`/compact`",
+            "correct": false
+        },
+        {
+            "text": "`/security-review`",
+            "correct": true
+        }
+    ],
+    "explanation": "`/security-review` runs a focused security review of active local code changes and returns prioritized vulnerability findings with remediation suggestions. It is not a full repository security audit, so keep code scanning and other security tooling in place. GitHub's own cookbook adds that chat can find common vulnerabilities, but you should not rely on it for a comprehensive analysis.\n\n**Why not the other options:**\n- **`/delegate`** — This hands changes to a remote repository as an AI-generated pull request. It does not produce a security review.\n- **`/fleet`** — This enables parallel subagent execution for parts of a task. It is not a security-focused review.\n- **`/compact`** — This summarizes conversation history to free context window space.\n\n**Source:** [GitHub Copilot CLI command reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference)",
+    "category": "Improve developer productivity with GitHub Copilot"
+}
